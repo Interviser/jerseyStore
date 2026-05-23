@@ -1,0 +1,46 @@
+body{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+.dashboard{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    width: 80vw;
+    height: 100vh;
+    background-color: rgb(221, 231, 229);
+    color: black;
+}
+.analysis_container{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    width: 90%;
+    height: 90%;
+    min-width:auto;
+    min-height: auto;
+}
+
+.analysis_div{
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 6px;
+    width: 90%;
+    height: 14%;
+    justify-content: center;
+    min-height: auto;
+    min-width: auto;
+}
+
+.total_revenue:hover{
+    transform: scale(1.02);
+   
+}
+
+

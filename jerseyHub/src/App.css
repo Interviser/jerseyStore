@@ -1,0 +1,35 @@
+.navbar{
+  display: flex;
+  background-color: rgb(65, 208, 208);
+  width: 100vw;
+  min-width: auto;
+  max-width: auto;
+  height: 50px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px 10px;
+  max-width: auto;
+
+  max-height: auto;
+}
+.item_div{
+  display: flex;
+  width: 40%;
+  justify-content: space-around;
+  max-width: auto;
+  min-width: auto;
+  overflow-x: auto;
+}
+.company_details{
+  display:flex;
+  width: 20%;
+  justify-content: center;
+  align-items: center;
+  min-width: auto;
+}
+.company_logo{
+  width: 25px;
+  height: 25px;
+  border-radius: 50px;
+  bottom : 0px;
+}
